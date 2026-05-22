@@ -1,0 +1,559 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605221133351ETOT4</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605221133354N6C6L</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Inicio: Welcome Eco-Streamers!</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Fernando Manchón</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779439655904</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1779439790435-0st7zn6kh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio: Welcome Eco-Streamers!</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio: Welcome Eco-Streamers!</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779439790435-0st7zn6kh</odePageId>
+      <odeBlockId>block-1779439807506-rn6jzdijo</odeBlockId>
+      <blockName>Project information</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779439790435-0st7zn6kh</odePageId>
+          <odeBlockId>block-1779439807506-rn6jzdijo</odeBlockId>
+          <odeIdeviceId>idevice-1779439807504-e62i07ayd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Welcome to the Eco-Streamers project! En esta unidad os vais a convertir en auténticos creadores de contenido digital con un propósito muy importante: concienciar a nuestra comunidad escolar sobre el cuidado del medio ambiente. A través de pequeños vídeos (estilo Reels o TikToks) totalmente en inglés, analizaremos los problemas ecológicos de nuestro instituto y propondremos soluciones sostenibles. ¡Es hora de usar vuestra voz y vuestra creatividad!</p>
+<p>Group: 1º ESO</p>
+<p>Subject: English</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779439807504-e62i07ayd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Welcome to the Eco-Streamers project! En esta unidad os vais a convertir en auténticos creadores de contenido digital con un propósito muy importante: concienciar a nuestra comunidad escolar sobre el cuidado del medio ambiente. A través de pequeños vídeos (estilo Reels o TikToks) totalmente en inglés, analizaremos los problemas ecológicos de nuestro instituto y propondremos soluciones sostenibles. ¡Es hora de usar vuestra voz y vuestra creatividad!</p>\n<p>Group: 1º ESO</p>\n<p>Subject: English</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779439668788-grng4a36s</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía Didáctica</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779439668788-grng4a36s</odePageId>
+      <odeBlockId>block-1779439928569-8wg6s66vz</odeBlockId>
+      <blockName>Contenido</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779439668788-grng4a36s</odePageId>
+          <odeBlockId>block-1779439928569-8wg6s66vz</odeBlockId>
+          <odeIdeviceId>idevice-1779439928567-vb51y4ia2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tarea 1 (Eco-Detective Hunt): Criterio 3.1 (Interacción Oral).<br />Tarea 2 (Drafting the Script): Criterio 2.1 (Producción Escrita).<br />Tarea 3 (Copyright Check): Criterio 4.1 (Mediación y alfabetización digital).<br />Tarea 4 (Recording): Criterio 2.2 (Producción Oral).<br />Tarea 5 (Screening): Criterio 1.1 (Comprensión Oral).<br />Resolución de problemas técnicos (Plan de Contingencia B2): Frente a caídas de red o fallos en dispositivos: 1. Uso de plantillas analógicas de andamiaje en papel para guiones y storyboards. 2. Activación de "Expertos Digitales" (alumnos mentores). 3. Flexibilización de tiempos de entrega para garantizar la inclusión y aplicar pautas DUA.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779439928567-vb51y4ia2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tarea 1 (Eco-Detective Hunt): Criterio 3.1 (Interacción Oral).<br />Tarea 2 (Drafting the Script): Criterio 2.1 (Producción Escrita).<br />Tarea 3 (Copyright Check): Criterio 4.1 (Mediación y alfabetización digital).<br />Tarea 4 (Recording): Criterio 2.2 (Producción Oral).<br />Tarea 5 (Screening): Criterio 1.1 (Comprensión Oral).<br />Resolución de problemas técnicos (Plan de Contingencia B2): Frente a caídas de red o fallos en dispositivos: 1. Uso de plantillas analógicas de andamiaje en papel para guiones y storyboards. 2. Activación de \"Expertos Digitales\" (alumnos mentores). 3. Flexibilización de tiempos de entrega para garantizar la inclusión y aplicar pautas DUA.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779439678952-e6mmayxd3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Your Digital Security</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Your Digital Security</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779439678952-e6mmayxd3</odePageId>
+      <odeBlockId>block-1779439966423-kgsgmnu6g</odeBlockId>
+      <blockName>5 Golden Rules for a Safe Digital Identity</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779439678952-e6mmayxd3</odePageId>
+          <odeBlockId>block-1779439966423-kgsgmnu6g</odeBlockId>
+          <odeIdeviceId>idevice-1779439966422-51xdv54xf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Antes de empezar a grabar, debemos asegurar nuestra privacidad y respetar los derechos de los demás. Recuerda estas normas fundamentales:</p>
+<p>Protect your Identity: No compartas datos personales (dirección, apellidos, contraseñas) en los vídeos. Usa un nickname.<br />Image Rights: Pide siempre permiso antes de grabar a un compañero (Ask for permission!).<br />Creative Commons (CC): No copies de Google. Usa música e imágenes libres de derechos (Pixabay/Unsplash) y cita al autor.<br />Digital Footprint &amp; Netiquette: Sé siempre amable y respetuoso en la red. Evita las mayúsculas sostenidas (gritar).<br />Privacy Settings: Subiremos los vídeos en modo "Oculto" o "Privado" en entornos educativos cerrados (Flip).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779439966422-51xdv54xf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Antes de empezar a grabar, debemos asegurar nuestra privacidad y respetar los derechos de los demás. Recuerda estas normas fundamentales:</p>\n<p>Protect your Identity: No compartas datos personales (dirección, apellidos, contraseñas) en los vídeos. Usa un nickname.<br />Image Rights: Pide siempre permiso antes de grabar a un compañero (Ask for permission!).<br />Creative Commons (CC): No copies de Google. Usa música e imágenes libres de derechos (Pixabay/Unsplash) y cita al autor.<br />Digital Footprint &amp; Netiquette: Sé siempre amable y respetuoso en la red. Evita las mayúsculas sostenidas (gritar).<br />Privacy Settings: Subiremos los vídeos en modo \"Oculto\" o \"Privado\" en entornos educativos cerrados (Flip).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779439697296-2jmw6itpc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. The Challenge: What Is An Eco-Streamer?</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. The Challenge: What Is An Eco-Streamer?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779439697296-2jmw6itpc</odePageId>
+      <odeBlockId>block-1779440015316-l95y5asqh</odeBlockId>
+      <blockName>Your Final Product: The Green Reel</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779439697296-2jmw6itpc</odePageId>
+          <odeBlockId>block-1779440015316-l95y5asqh</odeBlockId>
+          <odeIdeviceId>idevice-1779440015315-z049w51lt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El producto final de este proyecto consiste en la producción de un vídeo corto de concienciación medioambiental (de 1 a 2 minutos) en lengua inglesa.</p>
+<p>¿Cómo lo haremos?: Trabajaremos en equipos cooperativos de 4 personas. Diseñaremos el guion gráfico en Canva para Educación y grabaremos y editaremos el resultado final utilizando la plataforma segura Flip. El vídeo final debe proponer una acción directa y sostenible aplicable en nuestro centro educativo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779440015315-z049w51lt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El producto final de este proyecto consiste en la producción de un vídeo corto de concienciación medioambiental (de 1 a 2 minutos) en lengua inglesa.</p>\n<p>¿Cómo lo haremos?: Trabajaremos en equipos cooperativos de 4 personas. Diseñaremos el guion gráfico en Canva para Educación y grabaremos y editaremos el resultado final utilizando la plataforma segura Flip. El vídeo final debe proponer una acción directa y sostenible aplicable en nuestro centro educativo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779439716216-2pf8y3hgu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Road Map: Our Timeline</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Road Map: Our Timeline</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779439716216-2pf8y3hgu</odePageId>
+      <odeBlockId>block-1779441994978-2czf8jxvk</odeBlockId>
+      <blockName>Our 7-Session Journey</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779439716216-2pf8y3hgu</odePageId>
+          <odeBlockId>block-1779441994978-2czf8jxvk</odeBlockId>
+          <odeIdeviceId>idevice-1779441994975-somagyc3b</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Sesión 1: Eco-Detective Hunt (Investigación en el centro en grupos de 4 con tablets).<br />Sesiones 2 y 3: Scripting &amp; Storyboarding (Trabajo colaborativo online en Canva para Educación).<br />Sesión 4: Digital Footprint &amp; Copyright Check (Búsqueda de recursos libres en Pixabay por parejas).<br />Sesiones 5 y 6: Recording the Green Reel (Grabación y edición de audio/vídeo en Flip o CapCut).<br />Sesión 7: Screening &amp; Co-evaluation (Visionado colectivo en el aula y votación en Padlet).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779441994975-somagyc3b","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Sesión 1: Eco-Detective Hunt (Investigación en el centro en grupos de 4 con tablets).<br />Sesiones 2 y 3: Scripting &amp; Storyboarding (Trabajo colaborativo online en Canva para Educación).<br />Sesión 4: Digital Footprint &amp; Copyright Check (Búsqueda de recursos libres en Pixabay por parejas).<br />Sesiones 5 y 6: Recording the Green Reel (Grabación y edición de audio/vídeo en Flip o CapCut).<br />Sesión 7: Screening &amp; Co-evaluation (Visionado colectivo en el aula y votación en Padlet).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779439729286-iurdh84jn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Toolkit: Resources</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Toolkit: Resources</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779439729286-iurdh84jn</odePageId>
+      <odeBlockId>block-1779442039407-neckdcgi1</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779439729286-iurdh84jn</odePageId>
+          <odeBlockId>block-1779442039407-neckdcgi1</odeBlockId>
+          <odeIdeviceId>idevice-1779442039406-ykiblgknq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Useful resources:</p>
+<p>https://padlet.com/fernandomanchon/eco-streamers-realizacion-de-trabajo-ecologico-vz9u9isfchkm37m3</p>
+<p>https://www.symbaloo.com/shared/AAAAAUnHZZ4AA41-5EkKrA==</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779442039406-ykiblgknq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Useful resources:</p>\n<p>https://padlet.com/fernandomanchon/eco-streamers-realizacion-de-trabajo-ecologico-vz9u9isfchkm37m3</p>\n<p>https://www.symbaloo.com/shared/AAAAAUnHZZ4AA41-5EkKrA==</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779439750389-uxrw4y027</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Assessment: How will you be evaluated?</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Assessment: How will you be evaluated?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779439750389-uxrw4y027</odePageId>
+      <odeBlockId>block-1779442181249-aaqxf8ypu</odeBlockId>
+      <blockName>How will you be evaluated?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779439750389-uxrw4y027</odePageId>
+          <odeBlockId>block-1779442181249-aaqxf8ypu</odeBlockId>
+          <odeIdeviceId>idevice-1779442181246-m9q5pzeoh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para evaluar este proyecto de forma justa y transparente, utilizaremos la triangulación de la evaluación combinando tres herramientas digitales:</p>
+<p>Teacher's Rubric (Heteroevaluación): Una rúbrica digital en Moodle que valorará vuestra expresión oral en inglés, el mensaje ecológico y el respeto al derecho de autor. (Se asume flexibilidad: si tienes timidez, puedes usar voces en off con animaciones).<br />Peer-Evaluation Target (Coevaluación): Una diana de evaluación interactiva en Canva donde valoraréis de forma anónima y justificada el compromiso, reparto de tareas y respeto dentro de vuestro grupo cooperativo.<br />Self-Evaluation Form (Autoevaluación): Un cuestionario de Google Forms al final de la unidad para reflexionar sobre vuestro propio aprendizaje lingüístico y la resolución de problemas técnicos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779442181246-m9q5pzeoh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para evaluar este proyecto de forma justa y transparente, utilizaremos la triangulación de la evaluación combinando tres herramientas digitales:</p>\n<p>Teacher's Rubric (Heteroevaluación): Una rúbrica digital en Moodle que valorará vuestra expresión oral en inglés, el mensaje ecológico y el respeto al derecho de autor. (Se asume flexibilidad: si tienes timidez, puedes usar voces en off con animaciones).<br />Peer-Evaluation Target (Coevaluación): Una diana de evaluación interactiva en Canva donde valoraréis de forma anónima y justificada el compromiso, reparto de tareas y respeto dentro de vuestro grupo cooperativo.<br />Self-Evaluation Form (Autoevaluación): Un cuestionario de Google Forms al final de la unidad para reflexionar sobre vuestro propio aprendizaje lingüístico y la resolución de problemas técnicos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779439760035-z1vuycnvv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos y Descarga</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y Descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779439760035-z1vuycnvv</odePageId>
+      <odeBlockId>block-1779442233213-qu9linu4q</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779439760035-z1vuycnvv</odePageId>
+          <odeBlockId>block-1779442233213-qu9linu4q</odeBlockId>
+          <odeIdeviceId>idevice-1779442233211-bsqtvf1bk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría: Creado por Fernando Manchón Pachón - Departamento de Inglés.<br />Descripción: Recurso Educativo Abierto (REA) diseñado para el desarrollo de la competencia lingüística y digital en 1º de ESO mediante el proyecto "Eco-Streamers".<br />Licencia de uso: Este contenido está publicado bajo una licencia Creative Commons Attribution-NonCommercial-ShareAlike (CC BY-NC-SA 4.0).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779442233211-bsqtvf1bk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría: Creado por Fernando Manchón Pachón - Departamento de Inglés.<br />Descripción: Recurso Educativo Abierto (REA) diseñado para el desarrollo de la competencia lingüística y digital en 1º de ESO mediante el proyecto \"Eco-Streamers\".<br />Licencia de uso: Este contenido está publicado bajo una licencia Creative Commons Attribution-NonCommercial-ShareAlike (CC BY-NC-SA 4.0).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
